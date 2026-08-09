@@ -1,0 +1,5 @@
+C:\Users\PC\StockMarketAgent\venv\Scripts\activate
+
+cd C:\Users\PC\StockMarketAgent
+
+streamlit run streamlit_app.py

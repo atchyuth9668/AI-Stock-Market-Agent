@@ -1,0 +1,10 @@
+openai-agents
+google-genai
+yfinance
+streamlit
+plotly
+pandas
+numpy
+python-dotenv
+requests
+beautifulsoup4
