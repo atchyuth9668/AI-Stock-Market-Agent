@@ -1,0 +1,17 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.streamlit/secrets.toml
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+CUsersPCStockMarketAgentvenvScripts.txt
