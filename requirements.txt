@@ -7,4 +7,5 @@ pandas
 numpy
 python-dotenv
 requests
-beautifulsoup4ta
+beautifulsoup4
+ta
