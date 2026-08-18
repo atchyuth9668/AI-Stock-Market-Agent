@@ -1,17 +1,30 @@
 from google import genai
 
 from analysis_engine import build_deterministic_report
-from config import GEMINI_API_KEY
+from config import get_secret
 
-client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
+
+def _get_client():
+    api_key = get_secret("GEMINI_API_KEY")
+    if not api_key:
+        return None
+    try:
+        return genai.Client(api_key=api_key)
+    except Exception:
+        return None
 
 
 def analyze_stock(stock, indicators, news, signal=None, benchmark=None, competitors=None):
     safe_signal = signal or _fallback_signal()
     fallback_report = build_deterministic_report(stock, indicators, news, safe_signal, benchmark, competitors)
 
+    client = _get_client()
     if client is None:
-        return fallback_report
+        return f"""
+{fallback_report}
+
+> Gemini AI report is unavailable because GEMINI_API_KEY is not configured in Streamlit secrets.
+"""
 
     news_text = ""
     for article in news[:5]:
