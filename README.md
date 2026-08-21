@@ -2,6 +2,10 @@
 
 A Streamlit-based AI stock research dashboard for India and USA markets. It combines Yahoo Finance market data, technical indicators, fundamentals, news sentiment, market benchmark comparison, competitor analysis, and Gemini AI-generated investment reports.
 
+## Live Demo
+
+Open the deployed webpage at [aistockmarket9668.streamlit.app](https://aistockmarket9668.streamlit.app/).
+
 ## Features
 
 - India and USA stock search
@@ -36,6 +40,8 @@ GEMINI_API_KEY=your_gemini_api_key_here
 ```bash
 streamlit run streamlit_app.py
 ```
+
+For a local run, open [http://localhost:8501](http://localhost:8501).
 
 ## Disclaimer
 
